@@ -2,7 +2,7 @@
 
 💻 ICT Personnel | Computer Programmer | Web Developer | Tech Support
 
-📍 Philippines
+📍 Saskatchewan, Canada
 ---
 
 ## 🚀 About Me
