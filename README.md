@@ -1,8 +1,8 @@
 # Hi, I'm Ralph 👋
 
-💻 ICT Personnel | Computer Programmer | Web Developer | Tech Support
+💻 System Analyst | Computer Programmer | Web Developer | Tech Support
 
-📍 Saskatchewan, Canada
+📍 Canada
 ---
 
 ## 🚀 About Me
